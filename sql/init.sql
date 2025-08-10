@@ -1,0 +1,6 @@
+CREATE TABLE Users (
+    Id INT PRIMARY KEY IDENTITY,
+    Name NVARCHAR(100) NOT NULL
+);
+
+INSERT INTO Users (Name) VALUES ('Alice'), ('Bob');
